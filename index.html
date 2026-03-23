@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Canvas Interactivo</title>
+
+    <!-- ✅ FAVICON CORREGIDO (.jpg) -->
+    <link rel="shortcut icon" href="img/favicon.jpg" type="image/jpeg">
+    <link rel="icon" href="img/favicon.jpg" type="image/jpeg">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <span class="navbar-brand">Canvas Interactivo</span>
+    </div>
+</nav>
+
+<!-- CONTENIDO -->
+<div class="container mt-4 glass p-4">
+
+    <div class="row g-2">
+        
+        <!-- POSICIÓN -->
+        <div class="col-md-4">
+            <select id="posicion" class="form-control">
+                <option value="arriba">Arriba</option>
+                <option value="abajo">Abajo</option>
+                <option value="izquierda">Izquierda</option>
+                <option value="derecha">Derecha</option>
+                <option value="esq-izq">Esquina sup. izquierda</option>
+                <option value="esq-der">Esquina sup. derecha</option>
+            </select>
+        </div>
+
+        <!-- CANTIDAD -->
+        <div class="col-md-4">
+            <input type="number" id="cantidad" class="form-control" placeholder="Número de pelotas">
+        </div>
+
+        <!-- BOTÓN -->
+        <div class="col-md-4">
+            <button class="btn btn-success w-100" onclick="generar()">Generar pelotas</button>
+        </div>
+
+    </div>
+
+    <canvas id="canvas"></canvas>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer text-center mt-4 p-3">
+    <p>Desarrollado por: Laura Morales 👨‍💻</p>
+</footer>
+
+<!-- JS -->
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

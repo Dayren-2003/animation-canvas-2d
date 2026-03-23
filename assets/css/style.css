@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    background: url("../../img/atardecer.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial;
+}
+
+/* Glassmorphism */
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Canvas */
+canvas {
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    border: 2px solid white;
+}
+
+/* Footer */
+.footer {
+    color: white;
+    background: rgba(0,0,0,0.5);
+}
